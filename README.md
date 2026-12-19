@@ -45,7 +45,7 @@ Gitea 的 `DEFAULT_ACTIONS_URL` 指向 github.com，所以同一写法在 Gitea 
   uses: ddupan/ci-actions/spiffe-jwt-svid@v1
   with:
     audience: zot
-- run: echo "$SVID" | docker login zot-push.lab.ddupan.top --username zot --password-stdin
+- run: echo "$SVID" | docker login zot.lab.ddupan.top --username zot --password-stdin
   env:
     SVID: ${{ steps.svid.outputs.svid }}
 ```
