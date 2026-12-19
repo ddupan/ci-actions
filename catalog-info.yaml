@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ci-actions
+  description: Reusable CI actions for the ddupan homelab
+spec:
+  type: library
+  owner: user:default/panxiao81
+  lifecycle: production
+  system: delivery
